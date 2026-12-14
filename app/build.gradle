@@ -210,6 +210,10 @@ android {
         release {
             minifyEnabled false
             signingConfig signingConfigs.testkey
+            // Fork-only test build: installs beside the official app, with its own data.
+            applicationIdSuffix ".dev"
+            versionNameSuffix "-dev"
+            resValue 'string', 'app_name', 'DroidDeck XR Dev'
         }
     }
 
